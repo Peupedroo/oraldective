@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: oral-detective-ufpb
+    runtime: node
+    plan: starter
+    buildCommand: node --check server.cjs
+    startCommand: node server.cjs
+    disk:
+      name: classroom
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: SECURE
+        value: "1"
+      - key: NODE_VERSION
+        value: "24"
+      - key: DATA_DIR
+        value: /var/data
+      - key: CLASS_PASSWORD
+        sync: false
+      - key: PROFESSOR_PASSWORD
+        sync: false
