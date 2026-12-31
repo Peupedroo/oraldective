@@ -1,0 +1,7 @@
+{
+  "name": "oral-detective-ufpb",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "dependencies": { "@vercel/functions": "^4.0.10" }
+}
